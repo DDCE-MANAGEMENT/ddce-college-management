@@ -471,6 +471,38 @@ th{background:#e1eaf5}
 .staff-module .staff-note{color:#a13d13;font-weight:600}
 @media(max-width:600px){.staff-module{padding:12px}}
 
+
+/* SEMESTER 1 FULL GCAS STUDENT RECORDS - COLOURFUL WEBSITE MODULE */
+.student-records-module{background:linear-gradient(135deg,#f0f7ff 0%,#fff5f8 48%,#f2fff9 100%);padding:24px;border-radius:18px;margin-top:14px;border:1px solid #dbeafe}
+.student-records-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:linear-gradient(110deg,#173f8a,#6750b5,#b04483);color:#fff;padding:22px 24px;border-radius:16px;box-shadow:0 8px 22px #33415525}
+.student-records-heading h1{margin:0 0 7px;font-size:26px}.student-records-heading p{margin:0;color:#f1eaff}
+.student-records-stats{display:grid;grid-template-columns:repeat(3,minmax(120px,1fr));gap:12px;margin:16px 0}
+.student-record-stat{padding:15px 18px;border-radius:14px;color:#fff;box-shadow:0 5px 14px #1e293b12}.student-record-stat:nth-child(1){background:linear-gradient(120deg,#087e8b,#18a6a6)}.student-record-stat:nth-child(2){background:linear-gradient(120deg,#5b4bb7,#9275e8)}.student-record-stat:nth-child(3){background:linear-gradient(120deg,#c04b75,#ef8298)}
+.student-record-stat span{display:block;font-size:12px;opacity:.9}.student-record-stat strong{display:block;font-size:25px;margin-top:3px}
+.student-records-toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:16px 0;background:#fff;padding:13px;border-radius:13px;box-shadow:0 3px 12px #1e293b0c}
+.student-records-toolbar input[type="search"]{flex:1;min-width:240px;padding:13px 15px;border:1px solid #b8c9e6;border-radius:10px;font-size:15px;outline-color:#6750b5}
+.student-records-toolbar button{background:linear-gradient(120deg,#1769aa,#6750b5);border-radius:10px;font-weight:700}
+.student-records-status{font-weight:600;color:#334155;margin:10px 2px}
+.student-records-layout{display:grid;grid-template-columns:minmax(260px, .85fr) minmax(0,2fr);gap:15px;align-items:start}
+.student-records-list-panel,.student-records-detail-panel{background:#fff;border-radius:15px;padding:15px;box-shadow:0 5px 18px #33415512;border:1px solid #e2e8f0}
+.student-records-panel-title{font-size:17px;font-weight:800;color:#263b70;margin:0 0 12px}
+.student-records-list{display:grid;gap:9px;max-height:68vh;overflow:auto;padding-right:3px}
+.student-record-item{width:100%;text-align:left;margin:0;padding:12px;border:1px solid #dbeafe;background:linear-gradient(110deg,#f3f8ff,#fbf7ff);color:#243b64;border-radius:11px;cursor:pointer}
+.student-record-item:hover,.student-record-item.active{border-color:#6750b5;background:linear-gradient(110deg,#e7f1ff,#f4eaff);box-shadow:0 3px 10px #6750b522}
+.student-record-item strong{display:block;font-size:14px;margin-bottom:5px}.student-record-item small{display:block;color:#52647a;overflow-wrap:anywhere}
+.student-records-pagination{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}.student-records-pagination button{padding:8px 11px;border-radius:8px}
+.student-record-profile{display:flex;align-items:center;gap:14px;padding:15px;border-radius:13px;background:linear-gradient(110deg,#e5f4ff,#f3eaff,#fff0f5);margin-bottom:15px}
+.student-record-avatar{width:54px;height:54px;flex:0 0 54px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,#1769aa,#8b55c7);color:#fff;font-size:25px;font-weight:800}
+.student-record-profile h2{margin:0 0 5px;color:#25396d;font-size:20px}.student-record-profile p{margin:0;color:#52647a;font-size:13px;overflow-wrap:anywhere}
+.student-record-field-groups{display:grid;gap:12px}.student-record-field-group{border:1px solid #e2e8f0;border-radius:12px;overflow:hidden}
+.student-record-field-group h3{margin:0;padding:10px 13px;color:#fff;font-size:14px;background:linear-gradient(100deg,#1769aa,#6750b5)}
+.student-record-field-group:nth-child(2) h3{background:linear-gradient(100deg,#087e8b,#26a69a)}.student-record-field-group:nth-child(3) h3{background:linear-gradient(100deg,#a04483,#d36b8c)}.student-record-field-group:nth-child(4) h3{background:linear-gradient(100deg,#a05a16,#d49a35)}.student-record-field-group:nth-child(5) h3{background:linear-gradient(100deg,#4056a1,#6988d4)}
+.student-record-field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:12px;background:#fff}
+.student-record-field{min-width:0;padding:9px 10px;background:#f8fafc;border:1px solid #edf1f7;border-radius:8px}.student-record-field label{display:block;font-size:11px;font-weight:700;color:#64748b;margin-bottom:4px}.student-record-field div{font-size:13px;color:#1e293b;overflow-wrap:anywhere;white-space:pre-wrap}
+.student-records-empty{padding:22px;text-align:center;color:#64748b;background:#f8fafc;border-radius:10px}
+@media(max-width:850px){.student-records-layout{grid-template-columns:1fr}.student-records-list{max-height:300px}}
+@media(max-width:600px){.student-records-module{padding:10px}.student-records-heading{padding:17px}.student-records-heading h1{font-size:21px}.student-records-stats{grid-template-columns:1fr 1fr}.student-record-stat:last-child{grid-column:1/-1}.student-record-field-grid{grid-template-columns:1fr}.student-records-toolbar input[type="search"]{min-width:100%}}
+
 </style>
 </head>
 
@@ -490,6 +522,7 @@ th{background:#e1eaf5}
   <p id="message"></p>
 </div>
 
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
 <script>
@@ -624,7 +657,7 @@ function showDashboard(adminName) {
             <div class="dashboard-icon">👨‍🎓</div>
             <h3>Student Records</h3>
             <p>View and manage student records.</p>
-            <button onclick="alert('This module is not ready yet.')">Open</button>
+            <button id="studentRecordsButton">Open Student Records</button>
           </div>
 
           <div class="dashboard-card lesson">
@@ -662,6 +695,7 @@ function showDashboard(adminName) {
   document.getElementById("staffRecordsButton").onclick = openStaffRecords;
   document.getElementById("staffAttendanceButton").onclick = openStaffAttendance;
   document.getElementById("staffExperienceButton").onclick = openStaffExperience;
+  document.getElementById("studentRecordsButton").onclick = openStudentRecords;
 
   document.getElementById("logoutButton").onclick = async function() {
     await supabaseClient.auth.signOut();
@@ -1912,6 +1946,128 @@ async function openStaffAttendance(){
 }
 async function openStaffExperience(){
  const d=document.querySelector('.dashboard');if(!d)return;d.innerHTML=`<div class="staff-module"><h1>Staff Experience Year</h1><p>Experience is calculated from each staff member's Date of Joining up to today.</p><p id="staffExpMsg"></p><div class="staff-table-wrap" id="staffExpTable"></div>${staffBackButton()}</div>`;staffBindBack();const msg=document.getElementById('staffExpMsg'),wrap=document.getElementById('staffExpTable');const {data,error}=await supabaseClient.from('staff_records').select('staff_name,designation,subject_department,joining_date').order('staff_name');if(error){wrap.innerHTML=staffErrorBox(error);return;}const list=data||[];wrap.innerHTML=`<table><thead><tr><th>Staff Name</th><th>Designation</th><th>Subject / Department</th><th>Date of Joining</th><th>Experience</th></tr></thead><tbody>${list.map(x=>`<tr><td>${escapeHTML(x.staff_name)}</td><td>${escapeHTML(x.designation)}</td><td>${escapeHTML(x.subject_department||'')}</td><td>${escapeHTML(x.joining_date||'Not entered')}</td><td>${staffExperience(x.joining_date)}</td></tr>`).join('')||'<tr><td colspan="5">No staff records found.</td></tr>'}</tbody></table>`;msg.textContent='Total Staff: '+list.length;
+}
+
+
+/* SEMESTER 1 GCAS FULL DATA STUDENT RECORDS MODULE - DATABASE VIEW ONLY */
+async function openStudentRecords() {
+  const dashboard = document.querySelector(".dashboard");
+  if(!dashboard) return;
+  dashboard.innerHTML = `
+    <div class="student-records-module">
+      <div class="student-records-heading">
+        <div><h1>🎓 Student Records - Semester 1</h1><p>Dada Dukhayal College of Education | A.Y. 2026-2027 | Batch 2026-2028</p></div>
+        <div>📚 Complete GCAS Student Information</div>
+      </div>
+      <div class="student-records-stats">
+        <div class="student-record-stat"><span>Total Students</span><strong id="studentRecordsTotal">--</strong></div>
+        <div class="student-record-stat"><span>Semester</span><strong>SEM 1</strong></div>
+        <div class="student-record-stat"><span>Information Fields</span><strong>62</strong></div>
+      </div>
+      <div class="student-records-toolbar">
+        <input id="studentRecordSearch" type="search" placeholder="🔍 Search student by name, enrollment no., mobile, email, or any detail...">
+        <button id="refreshStudentRecordsButton">↻ Refresh Records</button>
+        <button id="studentRecordsBack" class="fee-secondary-btn">← Dashboard</button>
+      </div>
+      <p id="studentRecordsStatus" class="student-records-status">Student records are loading...</p>
+      <div class="student-records-layout">
+        <section class="student-records-list-panel">
+          <h2 class="student-records-panel-title">👥 Student List</h2>
+          <div id="studentRecordsList" class="student-records-list"><div class="student-records-empty">Loading students...</div></div>
+          <div class="student-records-pagination"><button id="studentRecordsPrev">Previous</button><span id="studentRecordsPage">Page 1</span><button id="studentRecordsNext">Next</button></div>
+        </section>
+        <section class="student-records-detail-panel">
+          <h2 class="student-records-panel-title">📋 Complete Student Details</h2>
+          <div id="studentRecordsDetails" class="student-records-empty">Search and select a student to view all details.</div>
+        </section>
+      </div>
+    </div>`;
+
+  let allStudentRecords = [], filteredStudentRecords = [], currentPage = 1, selectedEnrollment = "";
+  const pageSize = 8;
+  const status = document.getElementById("studentRecordsStatus");
+  const escape = value => escapeHTML(value === null || value === undefined || value === "" ? "—" : String(value));
+
+  document.getElementById("studentRecordsBack").onclick = async function() {
+    const {data: authData} = await supabaseClient.auth.getUser();
+    const userId = authData?.user?.id;
+    let adminName = "DDCE Admin";
+    if(userId) {
+      const {data: profile} = await supabaseClient.from("profiles").select("full_name").eq("id", userId).maybeSingle();
+      if(profile?.full_name) adminName = profile.full_name;
+    }
+    showDashboard(adminName);
+  };
+
+  function groupForField(key) {
+    if(["University","Round","MeritType","PK","College","Program","CollegeProgramType","Medium","Shift","EducationMode","SR. NO.","MajorSubject","ENROLLMENT NO.","ApplicationNo","OfferNo","ValidTillDate","AdmissionConfirmationDate","AdmissionConfirmationCategory","AdmissonCancel","CancelDate","FeeReciptNo"].includes(key)) return "Admission & College Details";
+    if(["Name","Gender","StudentCategory","Disability","BirthDate","MobileNo","Email","ReligionName","PhotoPath","SignPath"].includes(key)) return "Personal Details";
+    if(["StateName","DistrictName","TalukaName","CorrespondenceAddress","PermanentStateName","PermanentDistrictName","PermanentTalukaName","PermanentPincode","PermanentAddress"].includes(key)) return "Address Details";
+    if(key.startsWith("HSC") || key.startsWith("UG") || key.startsWith("PG") || key === "MeritMarks") return "Educational Details";
+    return "Other Details";
+  }
+
+  function showStudentDetails(row) {
+    const d = row.full_data || {};
+    selectedEnrollment = row.enrollment_no;
+    const groups = {};
+    Object.entries(d).forEach(([key,value]) => {
+      const group = groupForField(key);
+      (groups[group] ||= []).push([key,value]);
+    });
+    const order = ["Personal Details","Admission & College Details","Address Details","Educational Details","Other Details"];
+    const content = order.filter(g => groups[g]?.length).map(g => `
+      <section class="student-record-field-group"><h3>${escape(g)}</h3><div class="student-record-field-grid">
+      ${groups[g].map(([key,value]) => `<div class="student-record-field"><label>${escape(key)}</label><div>${escape(value)}</div></div>`).join("")}
+      </div></section>`).join("");
+    document.getElementById("studentRecordsDetails").className = "";
+    document.getElementById("studentRecordsDetails").innerHTML = `
+      <div class="student-record-profile"><div class="student-record-avatar">${escape((row.student_name||"S").trim().charAt(0).toUpperCase())}</div><div><h2>${escape(row.student_name)}</h2><p>Enrollment No.: ${escape(row.enrollment_no)} | Semester 1 | Batch 2026-2028</p></div></div>
+      <div class="student-record-field-groups">${content}</div>`;
+    renderStudentList();
+  }
+
+  function renderStudentList() {
+    const query = document.getElementById("studentRecordSearch").value.trim().toLowerCase();
+    filteredStudentRecords = allStudentRecords.filter(row => {
+      const searchable = [row.enrollment_no,row.student_name,...Object.values(row.full_data || {})].join(" ").toLowerCase();
+      return searchable.includes(query);
+    });
+    const totalPages = Math.max(1,Math.ceil(filteredStudentRecords.length/pageSize));
+    currentPage = Math.min(currentPage,totalPages);
+    const start=(currentPage-1)*pageSize, pageRows=filteredStudentRecords.slice(start,start+pageSize);
+    const list=document.getElementById("studentRecordsList");
+    list.innerHTML = pageRows.map(row => `<button class="student-record-item ${selectedEnrollment===row.enrollment_no?'active':''}" data-enrollment="${escape(row.enrollment_no)}"><strong>${escape(row.student_name)}</strong><small>${escape(row.enrollment_no)}</small><small>${escape(row.full_data?.MajorSubject || "")}</small></button>`).join("") || `<div class="student-records-empty">No student found. Search again.</div>`;
+    list.querySelectorAll(".student-record-item").forEach(btn => btn.onclick=()=>{
+      const row=pageRows.find(x=>x.enrollment_no===btn.dataset.enrollment);
+      if(row) showStudentDetails(row);
+    });
+    document.getElementById("studentRecordsPage").textContent=`Page ${currentPage} / ${totalPages} | ${filteredStudentRecords.length} students`;
+    document.getElementById("studentRecordsPrev").disabled=currentPage<=1;
+    document.getElementById("studentRecordsNext").disabled=currentPage>=totalPages;
+    if(filteredStudentRecords.length===0) document.getElementById("studentRecordsDetails").innerHTML="<div class='student-records-empty'>No matching student details.</div>";
+    else if(!filteredStudentRecords.some(x=>x.enrollment_no===selectedEnrollment)) showStudentDetails(pageRows[0] || filteredStudentRecords[0]);
+  }
+
+  async function loadStudentRecords() {
+    status.textContent="Semester 1 student records are loading from the website database...";
+    const {data,error}=await supabaseClient.from("student_full_details").select("semester,batch,enrollment_no,student_name,full_data").eq("semester",1).order("student_name",{ascending:true});
+    if(error) {
+      allStudentRecords=[];document.getElementById("studentRecordsTotal").textContent="0";
+      document.getElementById("studentRecordsList").innerHTML="<div class='student-records-empty'>Student data is not available yet. Please run the updated Semester 1 setup SQL in Supabase.</div>";
+      document.getElementById("studentRecordsDetails").innerHTML="<div class='student-records-empty'>Database se records load nahi hue: "+escape(error.message)+"</div>";
+      status.textContent="Database setup pending. Updated SQL file must be run once in Supabase.";return;
+    }
+    allStudentRecords=data||[];currentPage=1;
+    document.getElementById("studentRecordsTotal").textContent=allStudentRecords.length;
+    status.textContent=`${allStudentRecords.length} Semester 1 student records available. Search any detail and select a student to see all 62 fields.`;
+    renderStudentList();
+  }
+  document.getElementById("studentRecordSearch").addEventListener("input",()=>{currentPage=1;renderStudentList();});
+  document.getElementById("studentRecordsPrev").onclick=()=>{if(currentPage>1){currentPage--;renderStudentList();}};
+  document.getElementById("studentRecordsNext").onclick=()=>{if(currentPage<Math.ceil(filteredStudentRecords.length/pageSize)){currentPage++;renderStudentList();}};
+  document.getElementById("refreshStudentRecordsButton").onclick=loadStudentRecords;
+  await loadStudentRecords();
 }
 
 </script>
