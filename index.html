@@ -16,14 +16,41 @@ body{
 }
 
 .login-box{
-  background:white;
+  background:linear-gradient(145deg,#ffffff 0%,#f2f7ff 48%,#fff3fa 100%);
   width:min(420px,calc(100% - 30px));
   margin:60px auto;
-  padding:25px;
-  border-radius:12px;
-  box-shadow:0 4px 20px #0002;
+  padding:28px;
+  border:2px solid transparent;
+  border-radius:20px;
+  background-image:linear-gradient(145deg,#ffffff,#f2f7ff 48%,#fff3fa),
+                   linear-gradient(120deg,#1769aa,#8b55c7,#e45b91,#e0a12b);
+  background-origin:border-box;
+  background-clip:padding-box,border-box;
+  box-shadow:0 12px 32px #315f912b;
   text-align:center;
 }
+.login-box h2{
+  display:inline-block;margin:0 0 8px;padding:10px 24px;border-radius:14px;
+  color:#fff;background:linear-gradient(110deg,#1769aa,#6750b5,#c34d86);
+  box-shadow:0 5px 14px #6750b533;letter-spacing:1px;
+}
+.login-box h3{
+  margin:8px 0;color:#284b83;
+  background:linear-gradient(90deg,#1769aa,#8b55c7,#d34f87);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.login-box > p{color:#8b4c91;font-weight:700}
+.login-box input{
+  border:1px solid #c9d7ee;background:#fff;border-radius:10px;
+  padding:12px 13px;outline:none;transition:border-color .2s,box-shadow .2s;
+}
+.login-box input:focus{border-color:#7354bd;box-shadow:0 0 0 3px #7354bd20}
+.login-box button{
+  width:100%;margin:12px 0 4px;padding:12px;border-radius:10px;
+  background:linear-gradient(100deg,#1769aa,#6750b5,#bd4e87);
+  font-weight:700;letter-spacing:.4px;box-shadow:0 5px 13px #6750b533;
+}
+.login-box button:hover{filter:brightness(1.08)}
 
 input,select{
   box-sizing:border-box;
@@ -507,16 +534,107 @@ th{background:#e1eaf5}
 
 /* Developer credit footer */
 .ddce-developer-credit{
-  width:100%;margin:28px 0 0;padding:16px 12px;text-align:center;
-  background:linear-gradient(120deg,#17365d,#315f91);color:#fff;
-  font-size:13px;line-height:1.6;box-shadow:0 -2px 10px #00000010;
+  width:100%;margin:28px 0 0;padding:20px 12px;text-align:center;
+  background:linear-gradient(110deg,#123f70,#4c3995,#9c3f83,#c45b70);
+  color:#fff;font-size:13px;line-height:1.7;
+  box-shadow:0 -3px 16px #4c399533;
 }
-.ddce-developer-credit .credit-label{display:block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;opacity:.88}
-.ddce-developer-credit .credit-name{display:block;font-size:15px;font-weight:700;letter-spacing:.4px}
-.ddce-developer-credit .credit-college{display:block;font-size:11px;opacity:.88}
+.ddce-developer-credit .credit-label{
+  display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;
+  color:#ffe7a8;font-weight:700;
+}
+.ddce-developer-credit .credit-name{
+  display:block;width:fit-content;max-width:100%;margin:4px auto;
+  padding:3px 12px;border-radius:8px;font-size:17px;font-weight:800;
+  letter-spacing:.6px;color:#fff;background:linear-gradient(90deg,#f3a83b55,#ed6ca855,#8d78e855);
+  text-shadow:0 2px 5px #24103b88;
+}
+.ddce-developer-credit .credit-college{display:block;font-size:11px;color:#f4eaff}
 @media(max-width:480px){.ddce-developer-credit{font-size:12px;padding:13px 8px}.ddce-developer-credit .credit-name{font-size:13px}}
 
+
+
+/* Royal Gold theme: login panel and developer credit only */
+.login-box{
+  background:linear-gradient(145deg,#ffffff 0%,#fbf7ed 100%);
+  border:2px solid #c9a45b;
+  border-radius:16px;
+  box-shadow:0 14px 34px rgba(20,43,74,.16),0 0 0 5px rgba(213,174,96,.10);
+}
+.login-box h2{
+  color:#f8e8bd;
+  background:linear-gradient(135deg,#10243d 0%,#23466b 58%,#142b4a 100%);
+  border:1px solid #d5ae60;
+  box-shadow:0 5px 14px rgba(20,43,74,.20);
+  letter-spacing:1.2px;
+}
+.login-box h3{
+  color:#142b4a;
+  background:none;
+  -webkit-text-fill-color:#142b4a;
+  font-weight:800;
+}
+.login-box > p{color:#8b6a2e}
+.login-box input{
+  border:1px solid #c9b47f;
+  background:#fffdf8;
+  border-radius:8px;
+}
+.login-box input:focus{
+  border-color:#b88a35;
+  box-shadow:0 0 0 3px rgba(213,174,96,.22);
+}
+.login-box button{
+  color:#fff8e8;
+  background:linear-gradient(110deg,#142b4a 0%,#244b70 58%,#142b4a 100%);
+  border:1px solid #d5ae60;
+  border-radius:8px;
+  box-shadow:0 5px 13px rgba(20,43,74,.22);
+}
+.login-box button:hover{filter:brightness(1.12)}
+.ddce-developer-credit{
+  background:linear-gradient(110deg,#10243d 0%,#1b3b5d 52%,#10243d 100%);
+  border-top:3px solid #d5ae60;
+  color:#fff8e8;
+  box-shadow:0 -5px 18px rgba(20,43,74,.16);
+}
+.ddce-developer-credit .credit-label{
+  color:#f0d28c;
+  letter-spacing:2.2px;
+}
+.ddce-developer-credit .credit-name{
+  color:#f8e8bd;
+  background:linear-gradient(90deg,rgba(213,174,96,.18),rgba(255,248,232,.10),rgba(213,174,96,.18));
+  border:1px solid rgba(213,174,96,.72);
+  text-shadow:0 1px 3px rgba(0,0,0,.35);
+}
+.ddce-developer-credit .credit-college{color:#e9dfc8}
+
 </style>
+
+<style id="ddce-royal-gold-page-background">
+/* Royal Blue & Gold page background */
+html { min-height:100%; background:#101f38; }
+body {
+  min-height:100vh;
+  background-color:#101f38 !important;
+  background-image:
+    radial-gradient(ellipse at 12% 12%, rgba(218,177,92,.23) 0, rgba(218,177,92,0) 32%),
+    radial-gradient(ellipse at 88% 82%, rgba(197,151,65,.18) 0, rgba(197,151,65,0) 34%),
+    radial-gradient(circle at 50% 45%, rgba(49,79,119,.82) 0, rgba(16,31,56,.96) 72%),
+    linear-gradient(135deg,#0b172b 0%,#1c3558 48%,#0d1b31 100%) !important;
+  background-attachment:fixed !important;
+  color:#17365d;
+}
+/* Subtle gold ornamental highlights around the page */
+body::before {
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:-1; opacity:.26;
+  background-image:repeating-linear-gradient(135deg, transparent 0 48px, rgba(224,190,120,.10) 49px, transparent 50px 96px);
+}
+.dashboard { position:relative; }
+@media (max-width:700px) { body { background-attachment:scroll !important; } }
+</style>
+
 </head>
 
 <body>
