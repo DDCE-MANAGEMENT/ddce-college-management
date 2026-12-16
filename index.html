@@ -503,6 +503,19 @@ th{background:#e1eaf5}
 @media(max-width:850px){.student-records-layout{grid-template-columns:1fr}.student-records-list{max-height:300px}}
 @media(max-width:600px){.student-records-module{padding:10px}.student-records-heading{padding:17px}.student-records-heading h1{font-size:21px}.student-records-stats{grid-template-columns:1fr 1fr}.student-record-stat:last-child{grid-column:1/-1}.student-record-field-grid{grid-template-columns:1fr}.student-records-toolbar input[type="search"]{min-width:100%}}
 
+
+
+/* Developer credit footer */
+.ddce-developer-credit{
+  width:100%;margin:28px 0 0;padding:16px 12px;text-align:center;
+  background:linear-gradient(120deg,#17365d,#315f91);color:#fff;
+  font-size:13px;line-height:1.6;box-shadow:0 -2px 10px #00000010;
+}
+.ddce-developer-credit .credit-label{display:block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;opacity:.88}
+.ddce-developer-credit .credit-name{display:block;font-size:15px;font-weight:700;letter-spacing:.4px}
+.ddce-developer-credit .credit-college{display:block;font-size:11px;opacity:.88}
+@media(max-width:480px){.ddce-developer-credit{font-size:12px;padding:13px 8px}.ddce-developer-credit .credit-name{font-size:13px}}
+
 </style>
 </head>
 
@@ -2072,5 +2085,11 @@ async function openStudentRecords() {
 
 </script>
 
+
+<footer class="ddce-developer-credit" aria-label="Website developer credit">
+  <span class="credit-label">Designed &amp; Developed By</span>
+  <span class="credit-name">SHIVANI NISHANT CHANDIRAMANI</span>
+  <span class="credit-college">Dada Dukhayal College of Education, Adipur</span>
+</footer>
 </body>
 </html>
